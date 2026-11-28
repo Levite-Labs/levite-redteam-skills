@@ -1,7 +1,7 @@
 # P2A Classification — Levite Red-Team Skills
 
 **Project:** Levite Red-Team Skills (open-source release)
-**Owner (AFDG):** Pitat (levite-red-team) builds · TOoley (levite-audit) gates · Noonie (Levite) sponsors release
+**Owner:** Levite red-team builds · Levite audit gates · Levite sponsors release
 **Framework:** FORGE — pillar **SIGNAL** (Parity-to-Advantage)
 **Authored with:** `doc-coauthoring` skill
 **Date:** 2026-06-17
@@ -90,3 +90,4 @@ Promote toward T3 only if the pack grows a genuinely new surface (e.g. an automa
 attack-replay harness or a scoring standard the field lacks). Adding more
 OWASP-mapped skills keeps it T2. Demote to T1 if the corrections become common
 knowledge and the only remaining value is the checklist.
+
