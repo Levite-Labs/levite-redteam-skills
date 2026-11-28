@@ -20,7 +20,7 @@ poisoned password-reset flows, and inflated/garbage analytics. The fix is nearly
 free — almost every auth provider ships verification — most builders just never
 flip it on.
 
-## Attack Procedure (Pitat probe)
+## Attack Procedure
 1. Register with a synthetic address you do not control
    (`victim+probe@example.test`).
 2. Check whether the account reaches an active, usable state before any link is
@@ -54,3 +54,4 @@ polish; it is the baseline that makes every downstream identity assumption valid
 ## References
 - OWASP Top 10 A07:2021 — Identification and Authentication Failures
 - Supabase Auth / Firebase Auth email confirmation settings
+
