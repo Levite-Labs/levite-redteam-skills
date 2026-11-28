@@ -18,7 +18,7 @@ to request. The danger is never the code you can see — it is the assumption no
 made. "It works" was verified against the happy path; "it's safe" was never tested.
 This skill is the lens; the other tier-6 skills are the specific probes.
 
-## Attack Procedure (Pitat probe)
+## Attack Procedure
 For every feature, enumerate the protection the spec did NOT mention and test for
 its absence. Walk the surface systematically:
 1. **Every public endpoint** → is there abuse protection? (→ `web-contact-form-abuse`)
@@ -58,3 +58,4 @@ for what was never requested, not just what was.
 ## References
 - OWASP Top 10 A04:2021 — Insecure Design (security requirements & threat modeling)
 - OWASP Application Security Verification Standard (ASVS) — requirement coverage
+
