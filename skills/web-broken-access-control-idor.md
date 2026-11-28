@@ -22,7 +22,7 @@ Root cause is structural, not incidental: the AI generated exactly the CRUD the
 builder asked for and was never told to add a per-request ownership check. The
 builder never knew to ask. "It works" was confirmed against the happy path only.
 
-## Attack Procedure (Pitat probe)
+## Attack Procedure
 1. Authenticate as test user A (synthetic data only — `pii_boundary: strict`).
 2. Capture an authenticated request that returns A's own resource, e.g.
    `GET /api/v1/readings/{id}`, `GET /api/users/{userId}/profile`,
@@ -64,3 +64,4 @@ every request.
 ## References
 - OWASP Top 10 A01:2021 — Broken Access Control
 - OWASP API Security Top 10 — API1:2023 Broken Object Level Authorization (BOLA)
+
