@@ -17,7 +17,7 @@ feedback) ship with no abuse protection on nearly every AI-built app. The endpoi
 can be hammered to flood the owner's inbox, run up a transactional-email bill
 (SendGrid/Resend/SES per-send cost), or use the form as an open relay for spam.
 
-## Attack Procedure (Pitat probe)
+## Attack Procedure
 1. Locate every unauthenticated POST endpoint backed by an email send or DB write.
 2. Burst test: fire N requests in a tight loop from one origin. Record whether any
    throttle, challenge, or rejection appears.
@@ -60,3 +60,4 @@ IP rate limiting is one layer, never the only layer.
 - OWASP Top 10 A04:2021 — Insecure Design
 - OWASP Automated Threats — OAT-008 Credential/Form Abuse, OAT-016 Skewing
 - Cloudflare Turnstile / hCaptcha; provider-side send-rate caps
+
