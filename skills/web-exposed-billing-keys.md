@@ -19,7 +19,7 @@ APIs) and **service-role** keys (Supabase `service_role`, Firebase Admin). Shipp
 one of those to the browser with no usage cap is a five-hundred-dollar invoice
 waiting to happen, or a full data breach via privilege bypass.
 
-## Attack Procedure (Pitat probe)
+## Attack Procedure
 1. Pull the deployed frontend bundle: view-source, sourcemaps, `main.*.js`,
    `__NEXT_DATA__`, inlined env (`NEXT_PUBLIC_*`, `VITE_*`), and network responses.
 2. Grep for high-value patterns: `sk-`, `sk-ant-`, `sk_live_`, `service_role`,
@@ -64,3 +64,4 @@ and per-call provider keys. Triage by key type and billing/privilege impact, not
 - OWASP Top 10 A05:2021 — Security Misconfiguration
 - Supabase: anon vs service_role key model; Row Level Security
 - Stripe: restricted API keys (`rk_`) over secret keys (`sk_`)
+
